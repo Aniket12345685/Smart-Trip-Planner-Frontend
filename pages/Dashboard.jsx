@@ -17,7 +17,7 @@ export default function Dashboard() {
     (state) => state.trip.trips
   );
 
-  // 👇 USER NAME (NOT EMAIL)
+
   const userName =
     localStorage.getItem("userName");
 
